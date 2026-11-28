@@ -48,6 +48,8 @@ Everything is saved in your browser (`localStorage`), so it needs no account or 
 
 ## Getting started
 
+You need Node.js 20.19+ or 22.12+ (Vite 8 does not run on Node 18). With nvm, `nvm use` picks up the version from `.nvmrc`.
+
 ```bash
 git clone https://github.com/FarhanArshad80/Task-Manger.git
 cd Task-Manger
