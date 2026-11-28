@@ -74,7 +74,7 @@ src/
 │   ├── data/       # Task table, progress chart
 │   ├── layout/     # Navbar, sidebar
 │   └── ui/         # Card, button, badge, undo bar
-├── config/         # Navbar and sidebar link lists
+├── config/         # Sidebar links and page names
 ├── context/        # App state and localStorage persistence
 ├── pages/          # Dashboard, Tasks, Focus, Calendar, Progress, Analytics, About
 ├── routes/         # Route definitions
