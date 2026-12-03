@@ -107,6 +107,10 @@ export const AppProvider = ({ children }) => {
   // tell it which theme the page is in or they stay light in dark mode.
   useEffect(() => {
     document.documentElement.style.colorScheme = theme;
+    // The mobile browser bar matches the page background (slate-900 / slate-50).
+    document
+      .querySelector('meta[name="theme-color"]')
+      ?.setAttribute('content', theme === 'dark' ? '#0f172a' : '#f8fafc');
   }, [theme]);
 
   // Following the system means following it when it changes, too - a
