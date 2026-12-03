@@ -103,6 +103,12 @@ export const AppProvider = ({ children }) => {
     }
   }, [theme, themeChosen]);
 
+  // Date pickers and scrollbars are drawn by the browser, not Tailwind, so
+  // tell it which theme the page is in or they stay light in dark mode.
+  useEffect(() => {
+    document.documentElement.style.colorScheme = theme;
+  }, [theme]);
+
   // Following the system means following it when it changes, too - a
   // machine that turns dark at sunset should take an open tab with it.
   useEffect(() => {
