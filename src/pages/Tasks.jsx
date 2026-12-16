@@ -198,6 +198,7 @@ const Tasks = () => {
             ref={titleRef}
             placeholder="Initialize a new objective..."
             title="Press N to jump here · #words become tags"
+            aria-label="Task title"
             value={title}
             onChange={(e) => setTitle(e.target.value)}
             className="flex-1 px-4 py-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-transparent focus:outline-none focus:ring-2 focus:ring-indigo-500 text-sm"
@@ -206,6 +207,7 @@ const Tasks = () => {
             type="date"
             value={deadline}
             onChange={(e) => setDeadline(e.target.value)}
+            aria-label="Deadline"
             className="px-4 py-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-transparent focus:outline-none focus:ring-2 focus:ring-indigo-500 text-sm"
           />
           <select
